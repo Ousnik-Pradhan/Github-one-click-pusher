@@ -427,4 +427,4 @@ The Python script uses `subprocess` to run Git and GitHub CLI commands. It does 
 
 ## License
 
-This project is provided as-is. You may modify it for your own workflow. Add a license file if you want to grant others explicit reuse rights.
+MIT
